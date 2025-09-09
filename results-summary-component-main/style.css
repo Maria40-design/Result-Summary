@@ -1,0 +1,115 @@
+* {
+    margin: o;
+    padding: o;
+    box-sizing: border-box;
+}
+.attribution { font-size: 11px; text-align: center; }
+ .attribution a { color: hsl(228, 45%, 44%); }
+body {
+    font-size: 18;
+    font-weight: 500;
+}
+.container {
+    background-color: hsl(221, 100%, 96%);
+    margin: 30px;
+    padding: 100px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-content: center;
+    justify-content: center;
+}
+.parent1 {
+    padding:10px;
+    background: linear-gradient(180deg, hsl(252, 100%, 67%), hsl(241, 81%, 54%));
+    color: hsl(0, 0%, 100%);
+    border-radius: 20px;
+    border-radius: 20px;
+    text-align: center;
+} 
+.parent2 {
+    background-color: hsl(0, 0%, 100%);
+    padding: 16px;
+    border-radius: 20px;
+}
+p {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+.op {
+    opacity: 50%;
+}
+.con {
+    background-color:  hsl(224, 30%, 27%);
+    color: white;
+    border-radius: 20px;
+    width: 175px;
+    padding: 8px;
+}
+.bla {
+    color: black;
+}
+.one {
+    background-color: hsl(0, 100%, 96%);
+    padding: 10px;
+    border-radius: 5px;
+    color: hsl(0, 100%, 67%);
+    
+}
+.two {
+    background-color: hsl(38, 100%, 93%);
+    padding: 10px;
+    border-radius: 5px;
+    color: hsl(39, 100%, 56%);
+}
+.three {
+    background-color:  hsl(166, 100%, 92%);
+    padding: 10px;
+    border-radius: 5px;
+    color:  hsl(166, 100%, 37%);
+}
+.four {
+    background-color:  hwb(235 89% 2%);
+    padding: 8px;
+    border-radius: 5px;
+    color:  hsl(234, 85%, 45%);
+}
+.circle {
+    background: linear-gradient(180deg, #4E21CA, #4A58E0);
+    border-radius: 50%;
+    padding: 20px;
+    margin: 45px;
+    margin-bottom: 30px;
+    margin-top: 20px;
+}
+.ch1 {
+    opacity: 70%;
+    margin-top: 25px;
+}
+.ch2 {
+    font-size: 46px;
+}
+.ch3 {
+    opacity: 40%;  
+}
+.ch4 {
+    font-size: 20px;
+    padding-bottom: 15px;
+}
+.ch5 {
+    opacity: 70%;
+}
+@media screen and (max-width: 375px)
+ {
+    .container {
+    background-color: hsl(221, 100%, 96%);
+    margin: 30px;
+    padding: 100px;
+    display: grid;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    align-content: center;
+    justify-content: center;
+    }
+}
